@@ -1,0 +1,28 @@
+/* The hero is a live illustration, with a static SVG fallback. */
+.hero-art.hero-kinetic{margin:0 -20px 0 0;flex-direction:column}
+.hero-kinetic:before{display:none}
+.kinetic-scene{position:relative;flex:none;width:112%;max-width:680px;aspect-ratio:1;isolation:isolate}
+.hero-kinetic .kinetic-scene canvas,.kinetic-fallback{position:absolute;inset:0;display:block;width:100%;height:100%;min-height:0;max-height:none;max-width:none}
+.hero-kinetic .kinetic-scene canvas{opacity:0;transition:opacity .65s;z-index:1}
+.kinetic-fallback{opacity:1;transition:opacity .65s}
+.hero-kinetic .kinetic-scene.is-ready canvas{opacity:1}
+.kinetic-scene.is-ready .kinetic-fallback{opacity:0}
+.hero-kinetic .art-caption{position:absolute;bottom:26px;left:0;right:0;display:flex;align-items:center;justify-content:center;gap:12px;font-size:.6875rem;white-space:nowrap;color:#777d88}
+.hero-kinetic .caption-line{width:24px;height:1px;background:#a4aab4}
+@media(max-width:1100px){
+ .hero-art.hero-kinetic{margin:0 -16px 0 0}
+ .kinetic-scene{width:115%}
+ .hero-kinetic .art-caption{font-size:.6rem;gap:7px}
+}
+@media(max-width:800px){
+ .hero-art.hero-kinetic{height:580px;margin:0}
+ .kinetic-scene{width:106%}
+ .hero-kinetic .art-caption{font-size:.5625rem;bottom:50px}
+ .hero-kinetic .caption-line{display:none}
+}
+@media(max-width:600px){
+ .hero-art.hero-kinetic{width:calc(100% + 16px);height:365px;margin:7px 0 0}
+ .kinetic-scene{width:100%;max-width:380px}
+ .hero-kinetic .art-caption{bottom:7px;font-size:.625rem}
+}
+@media(prefers-reduced-motion:reduce){.hero-kinetic .kinetic-scene canvas,.kinetic-fallback{transition:none}}

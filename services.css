@@ -1,0 +1,69 @@
+/* Services are self-contained so their layout stays consistent across breakpoints. */
+.expertise-heading{margin-bottom:44px}
+.expertise-heading>p{max-width:360px;color:#65656e}
+.expertise-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:stretch}
+.expertise-card{--service-text:#1b1c21;--service-body:#656672;--service-line:#d9dce4;--service-accent:#252a38;display:flex;flex-direction:column;min-width:0;overflow:hidden;isolation:isolate;border:1px solid #e8e9ed;border-radius:26px;background:#f5f6f8;color:var(--service-text);transition:transform .45s var(--ease),box-shadow .45s var(--ease)}
+.expertise-card:hover{transform:translateY(-5px);box-shadow:0 20px 45px #1d263313}
+.expertise-copy{padding:32px 30px 0}
+.expertise-kicker{margin:0 0 22px;font-size:.6875rem;font-weight:600;line-height:1.5;letter-spacing:.11em;color:var(--service-body)}
+.expertise-card h3{margin:0 0 20px;font-size:clamp(1.5rem,2.2vw,2rem);letter-spacing:-.045em;line-height:1.12;font-weight:600;color:var(--service-text)}
+.expertise-description{font-size:1rem;line-height:1.7;color:var(--service-body);min-height:6.8em}
+.expertise-art{position:relative;display:flex;align-items:center;justify-content:center;height:235px;margin:10px 0 6px;overflow:hidden}
+.expertise-art img{width:100%;height:100%;object-fit:contain;transition:transform .8s var(--ease)}
+.expertise-web .expertise-art img{transform:translateY(5px)}
+.expertise-web:hover .expertise-art img{transform:translateY(0)}
+.expertise-mobile:hover .expertise-art img{transform:translateY(-7px) rotate(-1deg)}
+.expertise-software .expertise-art img{opacity:.95}
+.expertise-software:hover .expertise-art img{transform:scale(1.035);opacity:1}
+.expertise-bottom{padding:0 30px 27px;display:flex;flex-direction:column;flex:1}
+.expertise-capabilities{list-style:none;margin:0 0 24px;padding:0;color:var(--service-body);font-size:.875rem;line-height:1.6}
+.expertise-capabilities li{position:relative;padding:9px 0 9px 19px;border-bottom:1px solid var(--service-line)}
+.expertise-capabilities li:first-child{border-top:1px solid var(--service-line)}
+.expertise-capabilities li:before{content:"";position:absolute;top:18px;left:1px;width:5px;height:5px;border-radius:50%;background:currentColor;opacity:.65}
+.expertise-action{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;margin-top:auto;padding:0;border:0;background:none;text-align:left;color:var(--service-accent);font-size:.875rem;font-weight:500;line-height:1.5}
+.expertise-plus{display:inline-flex;align-items:center;justify-content:center;flex:none;width:32px;height:32px;border:1px solid var(--service-line);border-radius:50%;font-size:1.4rem;font-weight:300;transition:transform .3s,background .3s}
+.expertise-action:hover .expertise-plus{transform:rotate(90deg);background:#00000006}
+.expertise-action:focus-visible{border-radius:6px}
+.expertise-partnership{display:flex;align-items:center;justify-content:space-between;gap:28px;margin-top:36px;padding-top:32px;border-top:1px solid #e2e3e8}
+.expertise-partnership h3{font-size:1.125rem;letter-spacing:-.025em;line-height:1.3;margin-bottom:8px}
+.expertise-partnership p{font-size:.875rem;line-height:1.65}
+.expertise-partnership .button{font-size:.875rem;flex:none}
+.expertise-grid>.reveal:nth-child(2){transition-delay:.06s}
+.expertise-grid>.reveal:nth-child(3){transition-delay:.12s}
+@media(max-width:1150px) and (min-width:901px){
+  .expertise-grid{gap:16px}
+  .expertise-copy{padding:28px 22px 0}
+  .expertise-bottom{padding:0 22px 24px}
+  .expertise-kicker{font-size:.625rem;letter-spacing:.07em}
+  .expertise-description{min-height:8.5em}
+  .expertise-art{height:210px}
+  .expertise-capabilities{font-size:.8125rem}
+}
+@media(max-width:900px) and (min-width:601px){
+  .expertise-grid{grid-template-columns:1fr;gap:24px}
+  .expertise-card{display:grid;grid-template-columns:1.12fr 1fr;grid-template-rows:auto auto;column-gap:15px}
+  .expertise-copy{grid-column:1;grid-row:1;padding:32px 0 0 32px}
+  .expertise-card h3{font-size:2rem}
+  .expertise-description{min-height:0}
+  .expertise-art{grid-column:2;grid-row:1/3;height:100%;min-height:320px;margin:0;align-self:center}
+  .expertise-art img{max-height:340px}
+  .expertise-bottom{grid-column:1;grid-row:2;padding:24px 0 28px 32px}
+  .expertise-kicker{font-size:.6875rem;letter-spacing:.08em}
+  .expertise-partnership p{max-width:420px}
+}
+@media(max-width:600px){
+  .expertise-heading{margin-bottom:32px}
+  .expertise-heading>p{max-width:330px}
+  .expertise-grid{grid-template-columns:1fr;gap:24px}
+  .expertise-copy{padding:30px 27px 0}
+  .expertise-kicker{font-size:.6875rem;margin-bottom:20px}
+  .expertise-card h3{font-size:2rem}
+  .expertise-description{min-height:0}
+  .expertise-art{height:235px;margin:12px 0 5px}
+  .expertise-bottom{padding:0 27px 25px}
+  .expertise-capabilities{font-size:.875rem}
+  .expertise-partnership{align-items:flex-start;flex-direction:column;gap:22px;margin-top:30px;padding-top:27px}
+  .expertise-partnership p{font-size:.875rem}
+}
+@media(prefers-reduced-motion:reduce){.expertise-card,.expertise-art img,.expertise-plus{transition:none}.expertise-card:hover{transform:none}.expertise-card:hover .expertise-art img{transform:none}}
+

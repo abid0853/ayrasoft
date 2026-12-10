@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="420" viewBox="0 0 520 420" fill="none"><defs><filter id="shadow" x="-40%" y="-40%" width="180%" height="220%"><feDropShadow dx="0" dy="15" stdDeviation="13" flood-color="#34465e" flood-opacity=".14"/></filter><linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".5" stop-color="#e6edf5"/><stop offset="1" stop-color="#adbdcf"/></linearGradient><radialGradient id="halo"><stop stop-color="#dbe5f0" stop-opacity=".65"/><stop offset="1" stop-color="#f9fbfd" stop-opacity="0"/></radialGradient></defs><circle cx="260" cy="210" r="170" fill="url(#halo)"/>
+<g stroke="#bcc9d8"><circle cx="260" cy="210" r="147" stroke-dasharray="2 8"/><circle cx="260" cy="210" r="119"/><path d="M260 42v38M260 340v38M92 210h38M390 210h38" stroke-width="1.4"/></g>
+<g filter="url(#shadow)"><circle cx="260" cy="210" r="87" fill="url(#metal)" stroke="#fff" stroke-width="2"/><circle cx="260" cy="210" r="69" stroke="#afbed1" stroke-opacity=".6"/><g transform="translate(224 167) scale(1.9)"><path d="M4 33 17 6h7L12 33Zm18-17 14 17H25l-8-10Z" fill="#304058"/></g></g>
+<path d="M155 111c91-59 174-17 204 55" stroke="#697f9d" stroke-width="2" stroke-linecap="round"/>
+<circle cx="155" cy="111" r="9" fill="#f7f9fc" stroke="#8ba0bd" stroke-width="2"/><circle cx="359" cy="166" r="6" fill="#516d93"/>
+<circle cx="154" cy="293" r="7" fill="#f7f9fc" stroke="#8ba0bd" stroke-width="1.5"/>
+<circle cx="343" cy="300" r="11" fill="url(#metal)" stroke="#9babc0"/>
+<g font-family="Arial,sans-serif" font-size="12" letter-spacing="1.5" fill="#677b95"><text x="68" y="94">CURIOSITY</text><text x="374" y="159">CRAFT</text><text x="208" y="391">PURPOSE</text></g></svg>
