@@ -1,0 +1,35 @@
+# AyraSoft
+
+> Full-spectrum technology and software engineering company based at Amal Jyothi College of Engineering, Koovappally P.O., Kanjirappally, Kottayam, Kerala 686518, India.
+
+AyraSoft handles all technology works—from responsive websites, e-commerce platforms, and full-stack web applications to Android/iOS mobile apps, custom business and desktop software, AI & automation workflows, cloud infrastructure, UI/UX design, technical SEO, and embedded firmware / IoT systems.
+
+## Location
+- Campus / Hub: Amal Jyothi College of Engineering, Koovappally P.O., Kanjirappally, Kottayam, Kerala 686518, India
+- Coordinates: 9.5286° N, 76.8225° E
+- Service Area: Kanjirappally, Pala, Ponkunnam, Erattupetta, Kottayam, Kochi, Kerala, India, and global remote clients
+
+## Core Services
+- [Web Development](https://ayrasoft.work/#services): Websites, e-commerce stores, custom web apps, business portals, 3D/interactive web, performance optimization, and technical SEO.
+- [Mobile App Development](https://ayrasoft.work/#services): Android and iOS native and cross-platform apps, API integrations, and production releases.
+- [Custom Software, AI, Cloud & Embedded](https://ayrasoft.work/#services): Desktop software, enterprise platforms, AI & workflow automation, cloud systems, embedded firmware, and IoT integrations.
+
+## Flagship Product
+- [DentOS](https://ayrasoft.work/dentos.html): Dental practice management platform for clinics—covering appointments, digital patient records, dental charting, billing, WhatsApp reminders/receipts, analytics, and mobile access.
+
+## Notable Clients
+- Madukkakuzhy Dental Care
+- Endoroot Dental Clinic
+- Savaari (Android Mobility App)
+- DentZ Dental Care
+- J R Advanced Dental
+- People's Dental Care
+- Dr. Ameer Faizal's Dental Care
+- SkinClue
+
+## Contact
+- Website: https://ayrasoft.work/
+- Email: ayrasoftglobal@gmail.com
+- Phone / WhatsApp: +91 7306 201 272 / +91 6282 359 225
+- Instagram: https://www.instagram.com/ayrasoft/
+- Privacy Notice: https://ayrasoft.work/privacy.html

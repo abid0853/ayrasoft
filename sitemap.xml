@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://ayrasoft.work/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://ayrasoft.work/assets/og-image.png</image:loc>
+      <image:title>AyraSoft — Full-Stack Technology Company in Kanjirappally, Kottayam, Kerala</image:title>
+      <image:caption>Web, mobile, custom software, AI, cloud, embedded systems, and DentOS by AyraSoft near Amal Jyothi College of Engineering, Kanjirappally.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://ayrasoft.work/assets/services/web-development.svg</image:loc>
+      <image:title>Web Development Services — AyraSoft Kanjirappally, Kerala</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ayrasoft.work/assets/services/mobile-development.svg</image:loc>
+      <image:title>Mobile App Development Services — AyraSoft Kanjirappally, Kerala</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://ayrasoft.work/assets/services/custom-software.svg</image:loc>
+      <image:title>Custom Software, AI, Cloud &amp; Embedded Systems — AyraSoft Kanjirappally, Kerala</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ayrasoft.work/dentos.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://ayrasoft.work/assets/dentos-og.png</image:loc>
+      <image:title>DentOS by AyraSoft — Dental Practice Management Platform</image:title>
+      <image:caption>Appointments, digital patient records, dental charting, billing, WhatsApp reminders, and mobile access.</image:caption>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://ayrasoft.work/assets/dentos-og.png</video:thumbnail_loc>
+      <video:title>DentOS Practice Management Software Demonstration</video:title>
+      <video:description>Product walkthrough of DentOS by AyraSoft showing dental appointments, patient records, billing, and WhatsApp integration.</video:description>
+      <video:content_loc>https://ayrasoft.work/assets/videos/dentos-demo.mp4</video:content_loc>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://ayrasoft.work/privacy.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+</urlset>
